@@ -1,103 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UW Tacoma IT Asset Tracker</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UWT IT Asset Tracker</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="hero">
-    <div class="container">
-      <p class="eyebrow">Internship Project Prototype</p>
-      <h1>UW Tacoma IT Asset Tracker</h1>
-      <p class="subtitle">
-        Search campus devices by asset tag, browse by building and room, and review
-        sample maintenance details. Designed as a GitHub Pages-ready prototype for the UWT IT HelpDesk.
-      </p>
-    </div>
-  </header>
 
-  <main class="container main-grid">
-    <section class="card">
-      <h2>Search by Asset Tag</h2>
-      <p class="muted">Try sample tags like <strong>UWT-1001</strong>, <strong>UWT-2002</strong>, or <strong>UWT-3001</strong>.</p>
+<header>
+<h1>UWT IT Asset Tracker</h1>
+<p>Locate laptops, monitors, and campus devices by asset tag or location.</p>
+</header>
 
-      <form id="searchForm" class="search-row">
-        <input
-          id="searchInput"
-          type="text"
-          placeholder="Enter asset tag..."
-          aria-label="Search asset tag"
-        />
-        <button type="submit">Search</button>
-      </form>
+<section class="search-section">
 
-      <div class="quick-tags" id="quickTags"></div>
+<h2>Search Device</h2>
 
-      <div id="searchResult" class="result empty-state">
-        Search for a device to see details here.
-      </div>
-    </section>
+<input type="text" id="searchInput" placeholder="Enter Asset Tag (ex: UWT-1023)">
 
-    <section class="card">
-      <h2>Browse by Building & Room</h2>
-      <div class="filter-grid">
-        <div>
-          <label for="buildingSelect">Building</label>
-          <select id="buildingSelect">
-            <option value="">Select a building</option>
-          </select>
-        </div>
+<button onclick="searchAsset()">Search</button>
 
-        <div>
-          <label for="roomSelect">Room</label>
-          <select id="roomSelect" disabled>
-            <option value="">Select a room</option>
-          </select>
-        </div>
-      </div>
+</section>
 
-      <div id="roomResults" class="room-results empty-state">
-        Select a building and room to view devices assigned there.
-      </div>
-    </section>
+<section id="results">
 
-    <section class="card wide">
-      <div class="section-heading">
-        <div>
-          <h2>Asset Inventory</h2>
-          <p class="muted">Sample data shown below. Replace <code>assets.json</code> with real HelpDesk data later.</p>
-        </div>
-        <div class="pill" id="assetCount">0 assets</div>
-      </div>
+<h2>Device Info</h2>
 
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Asset Tag</th>
-              <th>Device</th>
-              <th>Building</th>
-              <th>Room</th>
-              <th>Status</th>
-              <th>Assigned To</th>
-            </tr>
-          </thead>
-          <tbody id="assetTableBody"></tbody>
-        </table>
-      </div>
-    </section>
-  </main>
+<div id="deviceCard" class="card hidden">
 
-  <footer class="footer">
-    <div class="container">
-      <p>
-        Built for internship demonstration purposes. Suitable for GitHub Pages deployment.
-      </p>
-    </div>
-  </footer>
+<p><strong>Asset Tag:</strong> <span id="assetTag"></span></p>
+<p><strong>Device:</strong> <span id="deviceType"></span></p>
+<p><strong>Building:</strong> <span id="building"></span></p>
+<p><strong>Room:</strong> <span id="room"></span></p>
+<p><strong>Status:</strong> <span id="status"></span></p>
 
-  <script src="script.js"></script>
+</div>
+
+<p id="notFound" class="hidden">Device not found.</p>
+
+</section>
+
+<section class="admin">
+
+<h2>Add / Edit Device</h2>
+
+<input id="newTag" placeholder="Asset Tag">
+<input id="newType" placeholder="Device Type">
+<input id="newBuilding" placeholder="Building">
+<input id="newRoom" placeholder="Room">
+<input id="newStatus" placeholder="Status">
+
+<button onclick="addDevice()">Save Device</button>
+
+</section>
+
+<footer>
+
+<p>University of Washington Tacoma IT Project</p>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
