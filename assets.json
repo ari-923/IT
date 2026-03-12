@@ -1,0 +1,90 @@
+[
+  {
+    "asset_tag": "UWT-1001",
+    "device_name": "Dell Latitude 7440",
+    "device_type": "Laptop",
+    "building": "Snoqualmie",
+    "room": "210",
+    "status": "Active",
+    "assigned_to": "HelpDesk Checkout Pool",
+    "last_seen": "March 10, 2026",
+    "notes": "Student loaner laptop ready for checkout."
+  },
+  {
+    "asset_tag": "UWT-1002",
+    "device_name": "Dell WD19 Dock",
+    "device_type": "Docking Station",
+    "building": "Snoqualmie",
+    "room": "210",
+    "status": "Active",
+    "assigned_to": "Front Counter",
+    "last_seen": "March 12, 2026",
+    "notes": "Used for loaner laptop imaging station."
+  },
+  {
+    "asset_tag": "UWT-2001",
+    "device_name": "Epson PowerLite Projector",
+    "device_type": "Projector",
+    "building": "Douglass",
+    "room": "101",
+    "status": "Maintenance",
+    "assigned_to": "Classroom Support",
+    "last_seen": "March 8, 2026",
+    "notes": "Lamp replacement requested."
+  },
+  {
+    "asset_tag": "UWT-2002",
+    "device_name": "Lenovo ThinkCentre M90q",
+    "device_type": "Desktop",
+    "building": "Douglass",
+    "room": "101",
+    "status": "Active",
+    "assigned_to": "Open Computer Lab",
+    "last_seen": "March 12, 2026",
+    "notes": "Lab workstation near instructor station."
+  },
+  {
+    "asset_tag": "UWT-2003",
+    "device_name": "Samsung 27in Monitor",
+    "device_type": "Monitor",
+    "building": "Douglass",
+    "room": "105",
+    "status": "Checked Out",
+    "assigned_to": "Faculty Temporary Use",
+    "last_seen": "March 11, 2026",
+    "notes": "Awaiting return to shared equipment closet."
+  },
+  {
+    "asset_tag": "UWT-3001",
+    "device_name": "MacBook Air M2",
+    "device_type": "Laptop",
+    "building": "Cherry Parkes",
+    "room": "214",
+    "status": "Active",
+    "assigned_to": "Media Lab",
+    "last_seen": "March 12, 2026",
+    "notes": "Available for media editing workshops."
+  },
+  {
+    "asset_tag": "UWT-3002",
+    "device_name": "Logitech Rally Bar",
+    "device_type": "Conference Device",
+    "building": "Cherry Parkes",
+    "room": "214",
+    "status": "Active",
+    "assigned_to": "Hybrid Classroom Support",
+    "last_seen": "March 12, 2026",
+    "notes": "Installed for Zoom-enabled classroom meetings."
+  },
+  {
+    "asset_tag": "UWT-4001",
+    "device_name": "HP LaserJet Pro",
+    "device_type": "Printer",
+    "building": "William Philip Hall",
+    "room": "115",
+    "status": "Missing",
+    "assigned_to": "Department Shared Printer",
+    "last_seen": "February 26, 2026",
+    "notes": "Last location unclear; needs verification."
+  }
+]
